@@ -1,82 +1,90 @@
 import Image from "next/image";
 
+const brandPillars = [
+  "Technical & Capable — deep automation + AI architecture expertise",
+  "No-Nonsense — clear communication, no fluff, outcome-first",
+  "Modern & Premium — dark, futuristic, high-clarity visual system",
+  "Trustworthy — security-first delivery with proper safeguards",
+];
+
 const motionTypes = [
-  "Kinetic typography (text animations)",
-  "Explainer scenes (icons + transitions)",
-  "Product demo overlays (cursor, highlights, callouts)",
-  "Social shorts intros/outros",
-  "Data storytelling charts in motion",
-  "Logo stings + brand reveal",
-  "Background loop animations",
-  "Template-driven bulk video rendering",
+  "Kinetic typography and cinematic text animation",
+  "Explainer scenes for AI workflows and automations",
+  "UI/product demo overlays with callouts",
+  "Short-form intros/outros for Reels and YouTube",
+  "Data storytelling animations and charts",
+  "Logo reveals and branded stings",
+  "Reusable template-based render pipelines",
 ];
 
-const installSteps = [
-  "Install Remotion in your project and run preview locally.",
-  "Create reusable compositions (Intro, Main scene, CTA, Outro).",
-  "Add data-driven props (title, bullet points, colors, logos).",
-  "Connect Antigravity workflow to auto-generate scene data.",
-  "Render final MP4 output and publish to YouTube/Shorts.",
+const installFlow = [
+  "Install and initialize Remotion project structure.",
+  "Create reusable compositions: Intro, Main, CTA, Outro.",
+  "Define props schema (headline, bullets, brand colors, logo).",
+  "Use Antigravity to generate scene payloads from prompts/scripts.",
+  "Render final MP4 outputs and publish across channels.",
 ];
 
-const videoScript = [
-  { time: "00:00 - 00:30", line: "Hook: Most people waste hours editing. Today I’ll show you how Remotion + Antigravity can automate motion graphics." },
-  { time: "00:30 - 01:30", line: "What you’ll build: one reusable motion template that turns prompts/data into ready-to-publish video assets." },
-  { time: "01:30 - 03:00", line: "What is Remotion: React-powered motion video framework for programmable scenes and batch rendering." },
-  { time: "03:00 - 05:00", line: "How Antigravity helps: automate idea -> script blocks -> scene payload -> final render workflow." },
-  { time: "05:00 - 07:00", line: "Install + setup walkthrough (project structure, composition files, render command)." },
-  { time: "07:00 - 10:00", line: "Live demo: update one JSON payload and regenerate a completely different motion video." },
-  { time: "10:00 - 12:00", line: "Use-cases for agencies: client intros, explainer snippets, launch teasers, social repurposing." },
-  { time: "12:00 - 14:00", line: "Common mistakes + fixes: over-animating, timing mismatch, font performance, render settings." },
-  { time: "14:00 - 15:00", line: "CTA: download templates + join ERAOFAI CLUB for full automation stack." },
+const scriptBlocks = [
+  ["00:00-00:30", "Hook: Stop manually editing every video. I’ll show how Remotion + Antigravity automates motion content."],
+  ["00:30-01:30", "Outcome: one reusable motion system that turns structured input into publish-ready assets."],
+  ["01:30-03:30", "What is Remotion: React-native way to program motion graphics and render at scale."],
+  ["03:30-05:30", "How Antigravity fits: prompt/script -> scene data -> auto render workflow."],
+  ["05:30-08:00", "Installation and setup walkthrough with practical folder structure."],
+  ["08:00-11:00", "Live demo: swap payload and regenerate completely new output."],
+  ["11:00-13:30", "Agency use-cases: client videos, explainers, launch snippets, repurposed content."],
+  ["13:30-15:00", "CTA: join ERAOFAI CLUB for templates and production workflows."],
 ];
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#05070d] text-white">
-      <header className="sticky top-0 z-20 border-b border-white/10 bg-[#05070d]/80 backdrop-blur">
+      <header className="sticky top-0 z-20 border-b border-white/10 bg-[#05070d]/85 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <div className="flex items-center gap-3">
-            <Image src="/eraofai-logo.svg" alt="Era of AI Club" width={150} height={32} priority />
-            <span className="rounded-full border border-cyan-400/40 px-3 py-1 text-xs text-cyan-300">Video Landing Page</span>
+            <Image src="/eraofai-logo.svg" alt="Era of AI Club" width={170} height={34} priority />
+            <span className="rounded-full border border-cyan-400/40 px-3 py-1 text-xs text-cyan-300">Brand-Compliant Build</span>
           </div>
-          <a href="https://www.eraofai.club" target="_blank" className="text-sm text-cyan-300 hover:text-cyan-200" rel="noreferrer">eraofai.club</a>
+          <a href="https://www.eraofai.club" target="_blank" rel="noreferrer" className="text-sm text-cyan-300 hover:text-cyan-200">
+            eraofai.club
+          </a>
         </div>
       </header>
 
       <main className="mx-auto max-w-6xl px-6 py-12">
         <section className="grid gap-8 md:grid-cols-2 md:items-center">
           <div>
-            <p className="mb-3 text-sm uppercase tracking-[0.2em] text-cyan-300">Era of AI Club</p>
+            <p className="mb-2 text-xs uppercase tracking-[0.3em] text-cyan-300">Era of AI Club</p>
             <h1 className="text-4xl font-bold leading-tight md:text-5xl">
               Remotion + Antigravity
-              <span className="block bg-gradient-to-r from-cyan-300 to-blue-500 bg-clip-text text-transparent">Motion Automation Playbook</span>
+              <span className="mt-1 block bg-gradient-to-r from-cyan-300 to-blue-500 bg-clip-text text-transparent">
+                Agentic Motion Automation System
+              </span>
             </h1>
-            <p className="mt-5 text-white/75">
-              Build programmable motion graphics with Remotion, automate scene generation with Antigravity workflows,
-              and ship high-quality video content faster.
+            <p className="mt-5 text-white/80">
+              Agentic automation setup for businesses that want real work handled properly.
+              This page shows exactly how to use Remotion + Antigravity to build scalable motion pipelines.
             </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <span className="rounded-full border border-white/20 px-4 py-2 text-sm">No-nonsense workflow</span>
-              <span className="rounded-full border border-white/20 px-4 py-2 text-sm">Agency-ready templates</span>
-              <span className="rounded-full border border-white/20 px-4 py-2 text-sm">Fast content ops</span>
+            <div className="mt-6 flex flex-wrap gap-3 text-sm">
+              <span className="rounded-full border border-white/20 px-4 py-2">Architecture-first</span>
+              <span className="rounded-full border border-white/20 px-4 py-2">Production-ready</span>
+              <span className="rounded-full border border-white/20 px-4 py-2">No-fluff execution</span>
             </div>
           </div>
 
           <div className="rounded-2xl border border-cyan-400/30 bg-gradient-to-br from-cyan-500/10 to-blue-600/10 p-6">
-            <h2 className="text-xl font-semibold">What this “insider skill” gives you</h2>
-            <ul className="mt-4 space-y-3 text-sm text-white/85">
-              <li>• Reusable video compositions driven by structured inputs.</li>
-              <li>• Automated scene assembly from prompts, notes, or script blocks.</li>
-              <li>• Faster batch content production for YouTube + Shorts + client deliverables.</li>
-              <li>• Clean handoff between creative strategy and production rendering.</li>
+            <h2 className="text-2xl font-semibold">Brand Voice Alignment</h2>
+            <ul className="mt-4 space-y-2 text-sm text-white/85">
+              {brandPillars.map((item) => (
+                <li key={item}>• {item}</li>
+              ))}
             </ul>
           </div>
         </section>
 
         <section className="mt-14 grid gap-6 md:grid-cols-2">
           <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-            <h3 className="text-2xl font-semibold">Motion graphics you can build</h3>
+            <h3 className="text-2xl font-semibold">Motion Graphics You Can Produce</h3>
             <ul className="mt-4 space-y-2 text-white/80">
               {motionTypes.map((type) => (
                 <li key={type}>• {type}</li>
@@ -85,30 +93,33 @@ export default function Home() {
           </div>
 
           <div className="rounded-2xl border border-white/10 bg-white/5 p-6">
-            <h3 className="text-2xl font-semibold">Installation flow</h3>
+            <h3 className="text-2xl font-semibold">Install + Use Flow</h3>
             <ol className="mt-4 space-y-3 text-white/80">
-              {installSteps.map((step, i) => (
-                <li key={step}><span className="mr-2 text-cyan-300">{i + 1}.</span>{step}</li>
+              {installFlow.map((step, i) => (
+                <li key={step}>
+                  <span className="mr-2 text-cyan-300">{i + 1}.</span>
+                  {step}
+                </li>
               ))}
             </ol>
           </div>
         </section>
 
         <section className="mt-14 rounded-2xl border border-white/10 bg-white/5 p-6">
-          <h3 className="text-2xl font-semibold">15-minute YouTube script (ready)</h3>
+          <h3 className="text-2xl font-semibold">YouTube Script (15 Minutes)</h3>
           <div className="mt-5 space-y-3">
-            {videoScript.map((part) => (
-              <details key={part.time} className="rounded-xl border border-white/10 bg-[#0c101a] p-4">
-                <summary className="cursor-pointer text-cyan-300">{part.time}</summary>
-                <p className="mt-2 text-white/80">{part.line}</p>
+            {scriptBlocks.map(([time, text]) => (
+              <details key={time} className="rounded-xl border border-white/10 bg-[#0c101a] p-4">
+                <summary className="cursor-pointer text-cyan-300">{time}</summary>
+                <p className="mt-2 text-white/80">{text}</p>
               </details>
             ))}
           </div>
         </section>
 
         <section className="mt-14 rounded-2xl border border-cyan-400/30 bg-gradient-to-r from-cyan-500/10 to-blue-600/10 p-8 text-center">
-          <h3 className="text-3xl font-bold">Want the full template pack?</h3>
-          <p className="mt-3 text-white/80">Join ERAOFAI CLUB and get production-ready automation templates.</p>
+          <h3 className="text-3xl font-bold">Deploy Your Own Motion Automation Stack</h3>
+          <p className="mt-3 text-white/80">Join ERAOFAI CLUB for templates, playbooks, and implementation support.</p>
           <a
             href="https://www.eraofai.club"
             target="_blank"
